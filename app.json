@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "Arthica",
+    "slug": "arthica-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo/icon.png",
+    "scheme": "arthica",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.arthica.ai"
+    },
+    "android": {
+      "package": "com.arthica.ai",
+      "backgroundColor": "#0B1020",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo/icon.png",
+        "backgroundColor": "#0B1020"
+      },
+      "edgeToEdgeEnabled": true,
+      "softwareKeyboardLayoutMode": "resize"
+    },
+    "web": {
+      "output": "static"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/logo/icon.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#0B1020"
+        }
+      ]
+    ],
+    "experiments": {
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "0673d9da-9ddb-4e15-9a7c-ddcfa406aaa0"
+      }
+    },
+    "owner": "musa6969"
+  }
+}
